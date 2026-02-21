@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chaelim Lim</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <h1>Chaelim Lim</h1>
+      <p class="sub">Artist & Researcher</p>
+      <nav class="nav">
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>Welcome</h2>
+      <p>This is a starter site. Next, we’ll add your images in /assets and build Work + About pages.</p>
+    </section>
+  </main>
+</body>
+</html>
